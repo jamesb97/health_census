@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Travel Recommendation</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <nav>
+      <h1>Travel Recommendation</h1>
+      <ul>
+        <li>
+          <a href="./travel_recommendation.html" id="home">Home</a>
+        </li>
+        <li>
+          <a href="./about_us.html" id="about" aria-current="page">About Us</a>
+        </li>
+        <li>
+          <a href="./contact_us.html" id="contact">Contact Us</a>
+        </li>
+        <li>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter a keyword"
+            aria-label="Search recommendations"
+          />
+        </li>
+        <li>
+          <button type="button" id="btnSearch">Search</button>
+        </li>
+        <li>
+          <button type="button" id="btnReset">Reset</button>
+        </li>
+      </ul>
+    </nav>
+    <main>
+      <h2>About Us</h2>
+      <p class="intro">
+        We help travelers find places that match a simple keyword, from beaches
+        and temples to whole countries.
+      </p>
+      <div id="results"></div>
+    </main>
+    <script src="./travel_recommendation.js"></script>
+  </body>
+</html>

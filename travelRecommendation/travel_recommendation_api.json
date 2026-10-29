@@ -1,0 +1,157 @@
+{
+  "id": 1,
+  "name": "Europe",
+  "description": "This is a travel recommendation for European countries",
+  "countries": [
+    {
+      "id": 1,
+      "name": "France",
+      "image": "https://example.com/france.jpg",
+      "description": "France is the capital of France"
+    },
+    {
+      "id": 2,
+      "name": "Germany",
+      "image": "https://example.com/germany.jpg",
+      "description": "Germany is the capital of Germany"
+    },
+    {
+      "id": 3,
+      "name": "Italy",
+      "image": "https://example.com/italy.jpg",
+      "description": "Italy is the capital of Italy"
+    },
+    {
+      "id": 4,
+      "name": "Spain",
+      "image": "https://example.com/spain.jpg",
+      "description": "Spain is the capital of Spain"
+    },
+    {
+      "id": 5,
+      "name": "Netherlands",
+      "image": "https://example.com/netherlands.jpg",
+      "description": "Netherlands is the capital of Netherlands"
+    },
+    {
+      "id": 6,
+      "name": "Austria",
+      "image": "https://example.com/austria.jpg",
+      "description": "Austria is the capital of Austria"
+    },
+    {
+      "id": 7,
+      "name": "Belgium",
+      "image": "https://example.com/belgium.jpg",
+      "description": "Belgium is the capital of Belgium"
+    },
+    {
+      "id": 8,
+      "name": "Denmark",
+      "image": "https://example.com/denmark.jpg",
+      "description": "Denmark is the capital of Denmark"
+    },
+    {
+      "id": 9,
+      "name": "Sweden",
+      "image": "https://example.com/sweden.jpg",
+      "description": "Sweden is the capital of Sweden"
+    },
+    {
+      "id": 10,
+      "name": "Norway",
+      "image": "https://example.com/norway.jpg",
+      "description": "Norway is the capital of Norway"
+    }
+  ],
+  "cities": [
+    {
+      "id": 1,
+      "name": "Paris",
+      "image": "https://example.com/paris.jpg",
+      "description": "Paris is the capital of France"
+    },
+    {
+      "id": 2,
+      "name": "Berlin",
+      "image": "https://example.com/berlin.jpg",
+      "description": "Berlin is the capital of Germany"
+    },
+    {
+      "id": 3,
+      "name": "Rome",
+      "image": "https://example.com/rome.jpg",
+      "description": "Rome is the capital of Italy"
+    },
+    {
+      "id": 4,
+      "name": "Madrid",
+      "image": "https://example.com/madrid.jpg",
+      "description": "Madrid is the capital of Spain"
+    },
+    {
+      "id": 5,
+      "name": "London",
+      "image": "https://example.com/london.jpg",
+      "description": "London is the capital of England"
+    },
+    {
+      "id": 6,
+      "name": "Amsterdam",
+      "image": "https://example.com/amsterdam.jpg",
+      "description": "Amsterdam is the capital of Netherlands"
+    },
+    {
+      "id": 7,
+      "name": "Vienna",
+      "image": "https://example.com/vienna.jpg",
+      "description": "Vienna is the capital of Austria"
+    },
+    {
+      "id": 8,
+      "name": "Brussels",
+      "image": "https://example.com/brussels.jpg",
+      "description": "Brussels is the capital of Belgium"
+    },
+    {
+      "id": 9,
+      "name": "Copenhagen",
+      "image": "https://example.com/copenhagen.jpg",
+      "description": "Copenhagen is the capital of Denmark"
+    },
+    {
+      "id": 10,
+      "name": "Stockholm",
+      "image": "https://example.com/stockholm.jpg",
+      "description": "Stockholm is the capital of Sweden"
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat",
+      "image": "https://example.com/angkor-wat.jpg",
+      "description": "A temple complex in Siem Reap, Cambodia."
+    },
+    {
+      "id": 2,
+      "name": "Parthenon",
+      "image": "https://example.com/parthenon.jpg",
+      "description": "An ancient temple on the Acropolis in Athens, Greece."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bondi Beach",
+      "image": "https://example.com/bondi.jpg",
+      "description": "A surf beach in Sydney, Australia."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana",
+      "image": "https://example.com/copacabana.jpg",
+      "description": "A city beach in Rio de Janeiro, Brazil."
+    }
+  ]
+}
