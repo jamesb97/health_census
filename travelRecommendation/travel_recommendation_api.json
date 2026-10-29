@@ -130,13 +130,13 @@
     {
       "id": 1,
       "name": "Angkor Wat",
-      "image": "https://example.com/angkor-wat.jpg",
+      "image": "https://images.pexels.com/photos/15890568/pexels-photo-15890568.jpeg",
       "description": "A temple complex in Siem Reap, Cambodia."
     },
     {
       "id": 2,
       "name": "Parthenon",
-      "image": "https://example.com/parthenon.jpg",
+      "image": "https://images.pexels.com/photos/5961718/pexels-photo-5961718.jpeg",
       "description": "An ancient temple on the Acropolis in Athens, Greece."
     }
   ],
@@ -144,13 +144,13 @@
     {
       "id": 1,
       "name": "Bondi Beach",
-      "image": "https://example.com/bondi.jpg",
+      "image": "https://images.pexels.com/photos/8858273/pexels-photo-8858273.jpeg",
       "description": "A surf beach in Sydney, Australia."
     },
     {
       "id": 2,
       "name": "Copacabana",
-      "image": "https://example.com/copacabana.jpg",
+      "image": "https://images.pexels.com/photos/18337868/pexels-photo-18337868.jpeg",
       "description": "A city beach in Rio de Janeiro, Brazil."
     }
   ]
