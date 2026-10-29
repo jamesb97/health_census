@@ -113,14 +113,14 @@ const searchRecommendations = () => {
     });
 };
 
-const resetResults = () => {
+function clearResults() {
   searchRequestId += 1;
   document.getElementById("searchInput").value = "";
   document.getElementById("results").innerHTML = "";
-};
+}
 
 document.getElementById("btnSearch").addEventListener("click", searchRecommendations);
-document.getElementById("btnReset").addEventListener("click", resetResults);
+document.getElementById("btnClear").addEventListener("click", clearResults);
 
 const contactForm = document.getElementById("contactForm");
 if (contactForm) {
