@@ -6,19 +6,19 @@
     {
       "id": 1,
       "name": "France",
-      "image": "https://example.com/france.jpg",
+      "image": "https://images.pexels.com/photos/35289942/pexels-photo-35289942.jpeg",
       "description": "France is the capital of France"
     },
     {
       "id": 2,
       "name": "Germany",
-      "image": "https://example.com/germany.jpg",
+      "image": "https://images.pexels.com/photos/18024301/pexels-photo-18024301.jpeg",
       "description": "Germany is the capital of Germany"
     },
     {
       "id": 3,
       "name": "Italy",
-      "image": "https://example.com/italy.jpg",
+      "image": "https://images.pexels.com/photos/34206528/pexels-photo-34206528.jpeg",
       "description": "Italy is the capital of Italy"
     },
     {
