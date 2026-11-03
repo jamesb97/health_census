@@ -142,3 +142,47 @@ main h2 {
 #contactStatus {
   min-height: 1.2em;
 }
+
+.about-statements,
+.team ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+.about-statements article,
+.team li {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.about-statements h3,
+.team h3 {
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+
+.about-statements ul {
+  padding-left: 18px;
+}
+
+.about-statements li + li {
+  margin-top: 6px;
+}
+
+.team ul {
+  list-style: none;
+}
+
+.team h2 {
+  margin-bottom: 12px;
+}
+
+.team p {
+  color: #2e7d32;
+  font-weight: bold;
+}
