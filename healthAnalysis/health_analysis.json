@@ -2,7 +2,7 @@
   "conditions": [
     {
       "name": "Thyroid",
-      "imagesrc": "thyroid.jpg",
+      "imagesrc": "https://images.pexels.com/photos/5712690/pexels-photo-5712690.jpeg",
       "symptoms": [
         "Fatigue",
         "Weight gain or loss",
@@ -19,7 +19,7 @@
     },
     {
       "name": "Diabetes",
-      "imagesrc": "diabeties.jpg",
+      "imagesrc": "https://images.pexels.com/photos/6942069/pexels-photo-6942069.jpeg",
       "symptoms": [
         "Frequent urination",
         "Increased thirst",
@@ -36,7 +36,7 @@
     },
     {
       "name": "High Blood Pressure",
-      "imagesrc": "blood_pressure.jpg",
+      "imagesrc": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
       "symptoms": [
         "Headaches",
         "Shortness of breath",
